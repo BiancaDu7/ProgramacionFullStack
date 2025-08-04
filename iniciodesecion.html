@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="iniciodesecion.css">
+<!--  -->
+    </head>
+<body><div class="main-container">
+
+            <div class="login-header">
+            <h2>Iniciar Sesión</h2>
+            </div>
+        <div class="login-form"> <!-- agrupa el formulario para mandar datos temporales -->
+        <form action="#" method="post"><!-- indica que los datos se manden de forma oculta-->
+
+            <div class="form-group"><!--  -->
+                <label for="email">Correo electrónico</label><!--Se agrega la etiqueta para poner el correo, el texto es lo que aparece al lado-->
+                <input type="email" id="email" name="email" required><!--el lugar donde el usuario tiene que poner el correo,"required"obliga que se complete-->
+            </div>
+
+            <div class="form-group"><!--Lo mismo que el de arriba pero con el password-->
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" required>
+            </div>            
+
+            <div class="form-group"><!--boton para mandar todo-->
+                <button type="submit">Ingresar</button>
+            </div>        
+
+            <button class="volver-btn" onclick="window.location.href='index.html'">Volver a la página principal</button>
+
+        <script src="iniciodesecion.js"></script>
+</body>
+</html>
